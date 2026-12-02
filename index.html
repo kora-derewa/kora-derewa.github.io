@@ -1,55 +1,41 @@
-```html name=index.html
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CDN</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDN derewa</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        :body { box-sizing: border-box; }
+        * { box-sizing: inherit; }
 
         body {
             min-height: 100vh;
+            margin: 0;
             display: grid;
             place-items: center;
-            background: #101827;
-            color: #ffffff;
-            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #fff;
+            font: 600 16px Arial, sans-serif;
         }
 
-        .card {
-            padding: 2.5rem 3rem;
-            border: 1px solid #355070;
+        main {
+            width: min(90%, 560px);
+            padding: 32px;
             border-radius: 24px;
-            background: #1a2639;
+            background: #172033;
+            border: 1px solid #2a3a57;
             text-align: center;
         }
 
-        h1 {
-            margin-bottom: 1rem;
-        }
-
-        p {
-            margin: 0.5rem 0;
-            color: #cbd5e1;
-        }
-
-        strong {
-            color: #ffffff;
-        }
+        h1 { margin: 0 0 12px; }
+        p { margin: 8px 0; }
+        .location { color: #9db9ff; font-size: 1.25rem; }
     </style>
 </head>
-
 <body>
-    <main class="card">
-        <h1>CDN from</h1>
-        <p><strong>waw1-pl</strong></p>
+    <main>
+        <h1>loeded from</h1>
+        <p class="location">waw1-pl</p>
     </main>
 </body>
 </html>
-```
